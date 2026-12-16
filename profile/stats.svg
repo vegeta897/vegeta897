@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Devin Spikowski&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 342, Total Commits  : 6127, Total PRs: 99, Total Issues: 108, Contributed to (last year): 6</desc>
+        <desc id="descId">Total Stars Earned: 342, Total Commits  : 6128, Total PRs: 99, Total Issues: 108, Contributed to (last year): 6</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 32.34880493915477;
+        stroke-dashoffset: 32.34838964790501;
       }
     }
   
